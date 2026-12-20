@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp orders for Hardin's recurrences for grid colourings with two monochromatic edges"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229604-two-monochromatic-edges?version=2"
+license: "CC-BY-4.0"
